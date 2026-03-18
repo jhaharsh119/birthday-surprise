@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Birthday Surprise</title>
+
+<link rel="stylesheet" href="surprise.css">
+
+</head>
+
+<body>
+
+<iframe 
+id="ytmusic"
+width="0"
+height="0"
+src="https://www.youtube.com/embed/oU8dJ3S2DyI?start=27&enablejsapi=1"
+frameborder="0"
+allow="autoplay">
+</iframe>
+
+<canvas id="fireworksCanvas"></canvas>
+
+<div class="container">
+
+<h1 class="title">Tap The Gift 🎁</h1>
+
+<div class="gift" onclick="openGift()">🎁</div>
+
+<h2 id="message">
+Happy Birthday Priyanshu ❤️
+</h2>
+
+<p class="from">
+Forever Yours – Anju 💖
+</p>
+
+
+<div class="proposal-box">
+
+<button class="proposal-btn" onclick="showProposal()">
+One Last Question ❤️
+</button>
+
+<div id="proposal" class="proposal">
+
+<p>Will you stay with me forever? ❤️</p>
+
+<button class="yes">YES ❤️</button>
+<button class="no" onmouseover="moveNo()">NO 😅</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/fireworks.js"></script>
+<script src="js/proposal.js"></script>
+
+</body>
+</html>
